@@ -76,7 +76,8 @@
       </tfoot>
     </table>
 ```
- 
+ ##### Example screenshot given below
+![alt text](https://github.com/tareq97/html-code/blob/master/html-table/screenshot-table/all.png)
 ----
 > **thead, tbody, tfoot -**  Used when you want to impose certain type of properties on the header, body or the footer of the table. For example here we have give 
 thead - color red
