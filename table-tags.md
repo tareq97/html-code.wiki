@@ -40,7 +40,7 @@
 ----
 > **col-group -** Used for specifying specific properties to columns of the table.
 ----
-> **col -**- 
+> **col -**- used with the attribute span(that means the number of columns you want to apply the specific property on) to apply properties selected in columns 
 ----
 > **thead, tbody, tfoot -**  Used when you want to impose certain type of properties on the header, body or the footer of the table. For example here we have give 
 thead - color red
