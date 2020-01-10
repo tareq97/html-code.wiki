@@ -21,7 +21,7 @@
 ##### Example screenshot given below
 ![alt text](https://github.com/tareq97/html-code/blob/master/screenshot-table/table.png "table-tag-example")
 ----
-> caption -** gives a name to table. by default the position of caption is in center top.
+> **caption -** gives a name to table. by default the position of caption is in center top.
 ```
 <table border="1px">
   <caption>This is Table1 example.</caption>`
@@ -38,15 +38,14 @@
 ##### Example screenshot given below
 ![alt text](https://github.com/tareq97/html-code/blob/master/screenshot-table/table.png "caption-tag-example")
 ----
-> col-group -** Used for specifying specific properties to columns of the table.
+> **col-group -** Used for specifying specific properties to columns of the table.
 ----
-> col -**- 
+> **col -**- 
 ----
-> thead -** 
+> **thead, tbody, tfoot -**  Used when you want to impose certain type of properties on the header, body or the footer of the table. For example here we have give 
+thead - color red
+tbody - color red
+tfoot - color red
 ----
-> tbody -**
-----
-> tfoot -**
-----
-> th -** Key mapping to type of data given in td tag cell.So when we write table after th should be used and then td
+> **th -** Key mapping to type of data given in td tag cell.So when we write table after th should be used and then td
 ----
