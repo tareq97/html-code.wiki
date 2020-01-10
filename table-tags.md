@@ -1,7 +1,7 @@
 # Welcome to the html-code wiki!
 
 ## Tags covered
-> **table** - Creates a 2 D table with elements.
+> **table -** Creates a 2 D table with elements.
 ##### Example tags code given below
 ```
 <table border="1px">
@@ -15,26 +15,38 @@
   </tr>
 </table>
 ```
+> **tr -** Represents a row in table. 
+----
+> **td -** Represents a cell in table for a particular column.This is actual data in the row.
 ##### Example screenshot given below
-
+![alt text](https://github.com/tareq97/html-code/blob/master/screenshot-table/table.png "table-tag-example")
 ----
-> caption - gives a name to table. by default the position of caption is in center top.
+> caption -** gives a name to table. by default the position of caption is in center top.
+```
+<table border="1px">
+  <caption>This is Table1 example.</caption>`
+  <tr>
+    <td>First</td>
+    <td>First</td>
+  </tr>
+  <tr>
+    <td>Second</td>
+    <td>Second</td>
+  </tr>
+</table>
+```
+##### Example screenshot given below
+![alt text](https://github.com/tareq97/html-code/blob/master/screenshot-table/table.png "caption-tag-example")
 ----
-> col - 
+> col-group -** Used for specifying specific properties to columns of the table.
 ----
-> col-group
+> col -**- 
 ----
-> tr
+> thead -** 
 ----
-> thead
+> tbody -**
 ----
-> tbody
+> tfoot -**
 ----
-> tfoot
+> th -** Key mapping to type of data given in td tag cell.So when we write table after th should be used and then td
 ----
-> th
-----
-> td
-----
-
-
