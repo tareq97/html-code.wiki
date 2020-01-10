@@ -1,6 +1,6 @@
 # Welcome to the html-code wiki!
 
-## Tags covered
+## HTML table tags covered
 > **table -** Creates a 2 D table with elements.
 ##### Example tags code given below
 ```
