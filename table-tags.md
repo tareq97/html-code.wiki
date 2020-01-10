@@ -15,11 +15,12 @@
   </tr>
 </table>
 ```
+
 > **tr -** Represents a row in table. 
 ----
 > **td -** Represents a cell in table for a particular column.This is actual data in the row.
 ##### Example screenshot given below
-![alt text](https://github.com/tareq97/html-code/blob/master/screenshot-table/table.png "table-tag-example")
+![alt text](https://github.com/tareq97/html-code/blob/master/html-table/screenshot-table/table.png)
 ----
 > **caption -** gives a name to table. by default the position of caption is in center top.
 ```
@@ -36,7 +37,7 @@
 </table>
 ```
 ##### Example screenshot given below
-![alt text](https://github.com/tareq97/html-code/blob/master/screenshot-table/table.png "caption-tag-example")
+![alt text](https://github.com/tareq97/html-code/blob/master/html-table/screenshot-table/caption.png)
 ----
 > **col-group -** Used for specifying specific properties to columns of the table.
 ----
@@ -110,5 +111,7 @@ tfoot - color red
       </tfoot>
     </table>
 ```
+ ##### Example screenshot given below
+![alt text](https://github.com/tareq97/html-code/blob/master/html-table/screenshot-table/head-body-foot.png)
 ----
 > **th -** Key mapping to type of data given in td tag cell.So when we write table after th should be used and then td
